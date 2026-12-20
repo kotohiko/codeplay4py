@@ -1,6 +1,3 @@
-Python:
-
-```python
 # Example 2.13: Dynamic Typing
 
 value = 10

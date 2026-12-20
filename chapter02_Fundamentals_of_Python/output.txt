@@ -1,0 +1,2 @@
+Hello, Python!
+This line is stored in a file.
